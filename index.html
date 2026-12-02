@@ -678,6 +678,260 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
 @media (max-width:760px){.fa-cards{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:860px){.fa-two{grid-template-columns:minmax(0,1fr)}.fa-anat{grid-template-columns:repeat(2,minmax(0,1fr))}.fa-chips{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.fa-ladder li{grid-template-columns:48px minmax(0,1fr) 5.5rem}.fa-ladder li .n:last-child{display:none}.fa-anat{grid-template-columns:minmax(0,1fr)}}
+/* Station 5 · Kachelstreifen */
+.ks{margin:72px 0 56px}
+.ks .fa-var{margin-top:0}
+.ks-intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,4vw,56px);margin-top:24px;align-items:start}
+.ks-intro p{max-width:62ch;margin:0 0 14px;font-size:1.08rem;line-height:1.5}
+.ks-intro .r3-title{margin:0 0 16px}
+.ks-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid var(--rule)}
+.ks-card{padding:14px 16px 4px 0;min-width:0}
+.ks-card + .ks-card{padding-left:16px;border-left:1px solid var(--hair)}
+.ks-card h4{margin:2px 0 10px;font-family:var(--f-display);font-weight:300;font-size:1.5rem;letter-spacing:-.01em}
+.ks-card dl{margin:0;display:grid;gap:0}
+.ks-card dl div{padding:6px 0;border-top:1px solid var(--hair)}
+.ks-card dt{font-family:"Roboto Mono",ui-monospace,Menlo,monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ks-card dd{margin:0;font-size:14px}
+.ks-ctrl{display:flex;flex-wrap:wrap;gap:12px 16px;margin:36px 0 20px;padding-top:16px;border-top:2px solid var(--rule)}
+.ks-ctrl .seg button{display:inline-flex;align-items:center;gap:8px}
+.ks-dot{display:inline-block;width:12px;height:12px}
+.ks-main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);align-items:start}
+.ks-strip{margin:0;position:sticky;top:calc(env(safe-area-inset-top,0px) + 64px)}
+.ks-stage{position:relative;aspect-ratio:1300/2611;max-height:calc(100vh - 150px);margin-inline:auto;background:var(--surface)}
+.ks-stage > img{position:absolute;inset:0;width:100%;height:100%;display:block;transition:opacity .25s}
+.ks-stage > img.loading{opacity:.5}
+.ks-hl[hidden]{display:none}
+.ks-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ks-svg .g line{stroke:#fff;stroke-width:3;stroke-dasharray:14 10;opacity:.85;vector-effect:non-scaling-stroke}
+.ks-svg .g text{fill:#fff;font:500 46px "Roboto Mono",ui-monospace,monospace;paint-order:stroke;stroke:rgba(0,0,0,.6);stroke-width:8px}
+.ks-svg .sel rect{fill:rgba(255,255,255,.12);stroke:#fff;stroke-width:3;vector-effect:non-scaling-stroke;cursor:pointer}
+.ks-svg .sel rect.on{fill:rgba(255,255,255,.22);stroke:var(--on-wine)}
+.ks-svg .sel circle{fill:var(--wine)}
+.ks-svg .sel text{fill:#fff;font:500 70px var(--f-body);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.ks-tag{position:absolute;right:8px;padding:3px 8px;background:rgba(17,17,17,.72);color:#fff;font:500 10.5px var(--f-body);letter-spacing:.06em;text-transform:uppercase;pointer-events:none}
+.ks-key{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-family:"Roboto Mono",ui-monospace,Menlo,monospace;font-size:11px;color:var(--muted)}
+.ks-key li{display:flex;align-items:center;gap:6px}
+.ks-key i{display:block;width:14px;height:3px}
+.ks-key i.tri{width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:9px solid var(--fg);background:none}
+.ks-key[hidden]{display:none}
+.ks-tiles{display:grid;gap:36px;min-width:0}
+.ks-tile{display:grid;gap:12px;scroll-margin-top:90px}
+.ks-th{display:flex;gap:14px;align-items:flex-start}
+.ks-n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--wine);color:var(--on-wine);font-weight:500;font-size:16px}
+.ks-th h4{margin:2px 0 2px;font-size:16px;font-weight:500}
+.ks-th p{margin:0;font-size:14px;color:var(--muted)}
+.ks-tile.on .ks-n{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--wine)}
+.ks-cmp{aspect-ratio:1/1}
+.ks-cmp > img,.ks-cmp .cs-before img{width:100%;height:100%;object-fit:cover}
+.ks-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;font-family:"Roboto Mono",ui-monospace,Menlo,monospace;font-size:11.5px;color:var(--muted)}
+.ks-zx{width:auto!important;margin-left:auto;display:inline-flex!important;align-items:center;border:1px solid var(--fg)!important;padding:5px 10px!important;color:var(--fg);font:500 11px var(--f-body);letter-spacing:.06em;text-transform:uppercase}
+.ks-zx img{display:none}
+.ks-zx:hover{background:var(--fg);color:var(--bg)}
+.ks-sw{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px}
+@media (max-width:860px){.ks-intro,.ks-main{grid-template-columns:minmax(0,1fr)}.ks-strip{position:static}.ks-stage{max-height:none;width:min(100%,420px)}}
+@media (max-width:520px){.ks-cards{grid-template-columns:minmax(0,1fr)}.ks-card + .ks-card{padding-left:0;border-left:0}}
+
+/* Kachelstreifen: Matrix aller vier Fassungen, breiter als die Textspalte */
+.ks-wide{position:relative;left:50%;transform:translateX(-50%);width:min(1760px,calc(100vw - 2*clamp(16px,2.5vw,40px)));margin-top:36px}
+.ks-ctrl{align-items:center;margin:0 0 20px}
+.ks-hint{margin-left:auto;font-size:13px;color:var(--muted)}
+.ks-key i.op{width:14px;height:10px;background:var(--bg);box-shadow:inset 0 0 0 1.5px #f0d000}
+.ks-n.s{width:20px;height:20px;font-size:11px;margin-right:2px}
+.ks-mx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px clamp(10px,1.2vw,20px);align-items:start}
+.ks-eh{border-top:2px solid var(--rule);padding-top:10px;font-family:var(--f-display);font-weight:300;font-size:clamp(1.3rem,2vw,1.8rem);letter-spacing:-.01em}
+.ks-eh b{font-family:var(--f-body);font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin-right:10px;vertical-align:4px}
+.ks-fh{display:flex;align-items:center;gap:8px;padding-top:8px;border-top:1px solid var(--hair);font-family:"Roboto Mono",ui-monospace,Menlo,monospace;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase}
+.ks-cell{margin:0;min-width:0}
+.ks-st,.ks-tl{position:relative;display:block;width:100%;padding:0;border:0;background:var(--surface);cursor:zoom-in}
+.ks-st{aspect-ratio:1300/2611}
+.ks-st > img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ks-st .ks-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ks-svg .sel rect{fill:rgba(255,255,255,.14);stroke:#fff;stroke-width:3;vector-effect:non-scaling-stroke}
+.ks-svg .sel circle{fill:var(--wine);stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.ks-svg .sel text{fill:#fff;font:500 84px var(--f-body);text-anchor:middle;dominant-baseline:central}
+.ks-mx.nohl .ks-hl{display:none}
+.ks-tl{aspect-ratio:1/1}
+.ks-tl img{width:100%;height:100%;object-fit:cover;display:block}
+.ks-tl .zx-badge{right:8px;bottom:8px;padding:4px 8px}
+.ks-rh{grid-column:1/-1;display:flex;gap:14px;align-items:flex-start;margin-top:28px;padding-top:14px;border-top:2px solid var(--rule)}
+.ks-rh h4{margin:2px 0;font-size:16px;font-weight:500}
+.ks-rh p{margin:0;font-size:14px;color:var(--muted)}
+@media (max-width:860px){.ks-mx{grid-template-columns:repeat(2,minmax(0,1fr))}.ks-eh,.ks-fh{display:none}.ks-cell::before{content:attr(data-l);display:block;font-family:"Roboto Mono",ui-monospace,Menlo,monospace;font-size:11px;text-transform:uppercase;margin-bottom:6px}.ks-hint{margin-left:0;width:100%}}
+
+/* Einzelstreifen links, Kachelmatrix rechts */
+.ks-split{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(20px,2.5vw,40px);align-items:start}
+.ks-one{margin:0;position:sticky;top:calc(env(safe-area-inset-top,0px) + 64px)}
+.ks-sw-ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.ks-sw-ctrl .seg button{display:inline-flex;align-items:center;gap:6px;padding:8px 12px}
+.ks-one .ks-st{width:100%}
+.ks-one .ks-st > img{transition:opacity .25s}
+.ks-wide.nohl .ks-hl{display:none}
+.ks-mx .ks-rh:first-of-type{margin-top:16px}
+@media (max-width:860px){.ks-split{grid-template-columns:minmax(0,1fr)}.ks-one{position:static}.ks-one .ks-st{width:min(100%,380px);max-height:none}}
+
+/* Probe oben über volle Breite, Streifen darunter */
+.ks-mx{margin-bottom:56px}
+.ks-mx .ks-rh{margin-top:20px}
+.ks-below{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start;border-top:2px solid var(--rule);padding-top:20px}
+.ks-below .ks-one{position:static}
+.ks-side .ks-ctrl{flex-direction:column;align-items:flex-start;margin:0}
+.ks-side .ks-key{flex-direction:column;gap:6px}
+.ks-side .ks-hint{margin-left:0}
+@media (max-width:760px){.ks-below{grid-template-columns:minmax(0,1fr)}}
+
+.ks-tl{aspect-ratio:auto;background:none}
+.ks-tl img{height:auto;object-fit:contain}
+
+/* Probe: Entwürfe untereinander, Farbwelten nebeneinander */
+.ks-mx{display:block}
+.ks-row:first-child{margin-top:0}
+.ks-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px clamp(12px,1.5vw,24px);margin-top:28px;align-items:start}
+.ks-row .ks-eh{grid-column:1/-1}
+.ks-row .ks-fh{margin-bottom:8px;border-top:0;padding-top:0}
+.ks-row .ks-tl img{max-height:85vh;width:auto;max-width:100%}
+.ks-row .ks-tl{display:inline-block;width:auto;max-width:100%}
+@media (max-width:860px){.ks-row .ks-eh,.ks-row .ks-fh{display:flex}.ks-row .ks-cell::before{content:none}}
+
+.ks-row .ks-eh{display:flex;align-items:center;gap:0}
+.ks-n-h{margin-right:14px;font-family:var(--f-body);font-size:16px;letter-spacing:0}
+
+/* mehr Luft zwischen den Abschnitten des Kachelstreifens */
+.ks{margin:120px 0 96px;scroll-margin-top:80px}
+.ks-intro{margin-top:40px}
+.ks-wide{margin-top:80px}
+.ks-row{margin-top:96px;padding-top:0}
+.ks-row:first-child{margin-top:0}
+.ks-row .ks-eh{margin-bottom:12px}
+.ks-mx{margin-bottom:112px}
+.ks-below{padding-top:32px}
+@media (max-width:860px){.ks{margin:80px 0 64px}.ks-wide{margin-top:56px}.ks-row{margin-top:64px}.ks-mx{margin-bottom:72px}}
+
+.ks-note{grid-column:1/-1;margin:6px 0 0;font-size:14px;color:var(--muted);max-width:70ch}
+
+/* Raumansicht groß, Legende darunter */
+.ks-below{grid-template-columns:minmax(0,1fr);justify-items:center;gap:24px}
+.ks-below .ks-one{width:min(100%,980px)}
+.ks-below .ks-sw-ctrl{justify-content:center}
+.ks-below .ks-sw-ctrl .seg button{padding:10px 18px;font-size:15px}
+.ks-side{width:min(100%,980px)}
+.ks-side .ks-ctrl{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 28px;border-top:1px solid var(--hair);padding-top:16px}
+.ks-side .ks-key{flex-direction:row;flex-wrap:wrap;gap:8px 24px}
+.ks-side .ks-hint{margin-left:auto}
+#ksOneCap{text-align:center}
+
+/* Einstiegs-Lightbox „Neu“ */
+.nw{padding:0;border:0;max-width:none;max-height:none;width:min(1280px,calc(100vw - 32px));margin:auto;background:transparent;color:var(--fg);overflow:visible}
+.nw::backdrop{background:rgba(14,14,14,.62);-webkit-backdrop-filter:blur(6px) saturate(.8);backdrop-filter:blur(6px) saturate(.8)}
+.nw[open]{animation:nwIn .5s cubic-bezier(.2,.7,.2,1) both}
+.nw[open]::backdrop{animation:nwFade .4s ease both}
+.nw.closing{animation:nwOut .28s ease both}
+@keyframes nwIn{from{opacity:0;transform:translateY(24px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes nwOut{to{opacity:0;transform:translateY(12px) scale(.99)}}
+@keyframes nwFade{from{opacity:0}to{opacity:1}}
+.nw-in{background:var(--bg);max-height:calc(100dvh - 32px);overflow:auto;padding:clamp(20px,3vw,40px);display:grid;gap:clamp(18px,2.4vw,28px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.nw-head{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 40px;align-items:end;border-bottom:2px solid var(--rule);padding-bottom:18px;padding-right:48px}
+.nw-kicker{grid-column:1/-1;margin:0;display:flex;align-items:center;gap:10px;font:500 12px "Roboto Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--wine)}
+.nw-dot{width:8px;height:8px;border-radius:50%;background:var(--wine);box-shadow:0 0 0 0 rgba(110,31,46,.5);animation:nwPulse 2s infinite}
+@keyframes nwPulse{70%{box-shadow:0 0 0 9px rgba(110,31,46,0)}100%{box-shadow:0 0 0 0 rgba(110,31,46,0)}}
+.nw-head h2{margin:0;font-family:var(--f-display);font-weight:300;font-size:clamp(2rem,4.4vw,3.6rem);line-height:.98;letter-spacing:-.025em}
+.nw-head h2 em{font-style:italic;color:var(--wine)}
+.nw-lead{margin:0;max-width:52ch;font-size:15px;line-height:1.5}
+.nw-x{position:absolute;top:-6px;right:-6px;width:44px;height:44px;border:1px solid var(--fg);background:none;color:var(--fg);font-size:16px;cursor:pointer}
+.nw-x:hover{background:var(--fg);color:var(--bg)}
+.nw-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.nw-card{margin:0;min-width:0;opacity:0;transform:translateY(14px);animation:nwCard .6s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(.15s + var(--i)*.08s)}
+@keyframes nwCard{to{opacity:1;transform:none}}
+.nw-card img{display:block;width:100%;height:auto;max-height:52vh;object-fit:cover;object-position:center top}
+.nw-card:nth-child(3){margin-left:clamp(6px,1vw,14px)}
+.nw-card figcaption{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 8px;align-items:baseline;margin-top:8px;font-size:13px}
+.nw-card figcaption b{font:500 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--wine)}
+.nw-card figcaption span{font-family:var(--f-display);font-size:1.15rem;font-weight:300}
+.nw-card figcaption em{grid-column:1/-1;display:flex;align-items:center;gap:6px;font:400 11px "Roboto Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;font-style:normal;color:var(--muted)}
+.nw-card figcaption em i{width:10px;height:10px;display:block}
+.nw-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.nw-foot .cta{text-decoration:none;min-height:44px}
+.nw-later{border:0;border-bottom:1px solid var(--fg);background:none;color:var(--fg);padding:4px 0;font:500 13px var(--f-body);cursor:pointer}
+.nw-pill{position:fixed;right:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);z-index:40;display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:0;background:var(--fg);color:var(--bg);font:500 13px var(--f-body);letter-spacing:.02em;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.25);animation:nwIn .4s ease both}
+.nw-pill[hidden]{display:none}
+.nw-pill:hover{background:var(--wine)}
+.ks-row.flash{animation:ksFlash 1.6s ease}
+@keyframes ksFlash{0%,40%{box-shadow:0 0 0 4px var(--wine)}100%{box-shadow:0 0 0 0 transparent}}
+@media (max-width:760px){
+  .nw-head{grid-template-columns:minmax(0,1fr)}
+  .nw-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:calc(-1*clamp(20px,3vw,40px));padding-inline:clamp(20px,3vw,40px)}
+  .nw-card{flex:0 0 72%;scroll-snap-align:start}
+  .nw-card:nth-child(3){margin-left:0}
+  .nw-card img{max-height:none}
+}
+@media (prefers-reduced-motion:reduce){.nw[open],.nw[open]::backdrop,.nw.closing,.nw-card,.nw-dot,.nw-pill,.ks-row.flash{animation:none;opacity:1;transform:none}}
+
+.nw:focus,.nw:focus-visible{outline:none}
+.nw-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr) clamp(4px,1vw,16px) minmax(0,1fr) minmax(0,1fr)}
+.nw-card:nth-child(3){margin-left:0;grid-column:4}
+.nw-card:nth-child(4){grid-column:5}
+.nw-card img{aspect-ratio:1152/1611;max-height:none}
+@media (min-width:761px){.nw-card img{max-height:50vh;width:auto;max-width:100%}}
+@media (max-width:760px){.nw-card:nth-child(3),.nw-card:nth-child(4){grid-column:auto}}
+
+.nw-in{background:color-mix(in srgb,var(--bg) 70%,transparent)}
+
+.ks-note{max-width:none;color:var(--fg);white-space:nowrap}
+@media (max-width:860px){.ks-note{white-space:normal}}
+
+.ks-note2{margin-top:2px}
+
+.ks-hl2{font-family:var(--f-display);font-weight:300;font-size:clamp(2.1rem,4.6vw,4rem);line-height:1.02;letter-spacing:-.02em;font-variation-settings:"opsz" 72;margin:0 0 72px;max-width:22em;text-wrap:balance}
+
+.station.ks{margin:0;scroll-margin-top:60px}
+.station.ks .ks-intro{margin-top:8px}
+.station.ks .ks-wide{margin-top:48px}
+.station.ks .ks-mx{margin-bottom:96px}
+
+/* 05b innerhalb von Station 5 */
+.ks5b{margin:120px 0 96px;padding-top:clamp(40px,5vw,72px);border-top:2px solid var(--rule);scroll-margin-top:60px}
+.ks5b-head{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px clamp(24px,4vw,56px)}
+.ks5b-when::before{content:none!important}
+.ks5b-num{display:block;font-family:var(--f-display);font-weight:200;font-size:clamp(3.6rem,8.1vw,7.65rem);line-height:.8;letter-spacing:-.03em;color:var(--fg);margin-bottom:14px;font-variation-settings:"opsz" 72}
+.ks5b .ks-wide{margin-top:48px}
+@media (max-width:860px){.ks5b-head{grid-template-columns:minmax(0,1fr)}.ks5b-num{font-size:clamp(3.6rem,18vw,5.4rem)}}
+
+.ks5b{counter-increment:st}
+
+/* 06: Kopf neu gesetzt */
+.ks5b-head .body h2{margin-bottom:20px}
+.ks-lead{font-size:clamp(1.2rem,1.6vw,1.45rem)!important;line-height:1.4!important;max-width:40ch!important;margin:0 0 48px!important;font-weight:300}
+.ks-intro2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(28px,4vw,56px);align-items:start;border-top:1px solid var(--hair);padding-top:24px}
+.ks-txt p{font-size:15px!important;line-height:1.55!important;margin:0 0 12px!important;color:var(--fg)}
+.ks-cmpt{width:100%;border-collapse:collapse;font-size:14px}
+.ks-cmpt thead th{vertical-align:bottom;padding:0 12px 12px 0;border-bottom:2px solid var(--rule);font-family:var(--f-display);font-weight:300;font-size:1.35rem;letter-spacing:-.01em;text-transform:none;color:var(--fg)}
+.ks-cmpt thead th .ks-n{width:28px;height:28px;font-size:13px;margin-bottom:8px;font-family:var(--f-body)}
+.ks-cmpt thead th em{display:block;font:500 11px var(--f-body);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);margin-bottom:2px}
+.ks-cmpt tbody th{width:6.5rem;font:400 10.5px "Roboto Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:10px 12px 10px 0;vertical-align:top}
+.ks-cmpt td{padding:10px 12px 10px 0;vertical-align:top;border-bottom:1px solid var(--hair)}
+.ks-cmpt tbody th{border-bottom:1px solid var(--hair)}
+@media (max-width:980px){.ks-intro2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.ks-cmpt tbody th{width:4.5rem}.ks-cmpt thead th{font-size:1.1rem}}
+
+/* 06 breiter, ohne erzwungene Umbrüche */
+.ks-lead{max-width:none!important;text-wrap:pretty}
+.ks5b .ks-intro2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:0 0 96px;padding-top:28px;border-top:2px solid var(--rule)}
+.ks5b .ks-txt p{max-width:none!important;font-size:16px!important;text-wrap:pretty}
+@media (min-width:1100px){.ks-cmpt td,.ks-cmpt thead th{white-space:nowrap}}
+.ks-cmpt tbody th{white-space:nowrap}
+.ks5b .ks-wide{margin-top:56px}
+
+/* mehr Raum zwischen den Entwürfen */
+.ks5b .ks-row + .ks-row{margin-top:clamp(96px,10vw,160px)}
+.ks5b .ks-row .ks-eh{padding-top:20px;margin-bottom:20px}
+.ks5b .ks-row .ks-fh{margin-bottom:12px}
+.ks5b .ks-note{margin-top:20px}
+@media (max-width:860px){.ks5b .ks-row + .ks-row{margin-top:72px}}
+
+.ks5b .ks-intro2{border-top:0;padding-top:0}
+
+.ks-lead{font-weight:500!important}
+
+.nw-lead{font-weight:500}
 </style>
 
 <div class="wrap">
@@ -710,10 +964,11 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
   <a href="#planung"><span>2</span>Planung</a>
   <a href="#bestand"><span>3</span>Bestand</a>
   <a href="#befund"><span>4</span>Befund</a>
-  <a href="#farbe"><span>5</span>Farbstudien</a>
-  <a href="#farbanalyse"><span>6</span>Farbanalyse</a>
-  <a href="#ergebnis"><span>7</span>Ergebnis</a>
-  <a href="#patina"><span>8</span>Patina</a>
+  <a href="#ergebnis"><span>5</span>Entwürfe</a>
+  <a href="#kachelstreifen"><span>6</span>Formsprache</a>
+  <a href="#farbe"><span>7</span>Farbstudien</a>
+  <a href="#farbanalyse"><span>8</span>Farbanalyse</a>
+  <a href="#patina"><span>9</span>Patina</a>
 </nav>
 
 <!-- 1 -->
@@ -792,9 +1047,279 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
   </div>
 </section>
 
-<!-- 5 -->
+<!-- 5 · Ergebnis -->
+<section class="station" id="ergebnis">
+  <div class="when"><b>Station 5</b></div>
+  <div class="body">
+    <h2>Erste Skizze des Musterverlaufs</h2>
+    <p>Grundlage für die Reproduktion als Digitaldruck sind drei Ausschnitte aus dem Foto von 1924. Sie wurden nachgeschärft und per Bildabgleich im Foto verortet. Jeder Ausschnitt zeigt eine Fläche von 0,79 × 1,87 m auf Wand B in doppelter Fotoauflösung. Aus ihnen werden die Druckvorlagen in Originalgröße nachempfunden, formtreu zum Foto, aber mit flach gemalten Farbflächen statt errechneter Fotopixel.</p>
+    <div class="grid g3 repro">
+      <figure><img src="img/repro-ausschnitt-1.jpg" alt="Ausschnitt 1 aus dem Foto 1924: aufsteigender Stamm mit großen, mehrfach konturierten Wolkenblüten" width="426" height="1010" loading="lazy"><figcaption><b>Ausschnitt 1</b> · links neben der Ofennische</figcaption></figure>
+      <figure><img src="img/repro-ausschnitt-2.jpg" alt="Ausschnitt 2 aus dem Foto 1924: verzweigter Stamm, dicht mit Wolkenblüten besetzt" width="426" height="1010" loading="lazy"><figcaption><b>Ausschnitt 2</b> · rechts neben der Ofennische, über der Tür</figcaption></figure>
+      <figure><img src="img/repro-ausschnitt-3.jpg" alt="Ausschnitt 3 aus dem Foto 1924: Wolkenblüten über der Ofennische, hochkant dargestellt" width="426" height="1010" loading="lazy"><figcaption><b>Ausschnitt 3</b> · über der Ofennische, hochkant dargestellt</figcaption></figure>
+    </div>
+    <div class="tbl" style="margin-top:24px"><table>
+      <thead><tr><th>Ausschnitt</th><th>Lage auf Wand B</th><th>Fläche</th><th>Druckdaten bei 180 dpi</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>links neben der Ofennische</td><td class="m">0,79 × 1,87 m</td><td class="m">5.599 × 13.274 px</td></tr>
+        <tr><td>2</td><td>rechts neben der Ofennische, über der Tür</td><td class="m">0,79 × 1,87 m</td><td class="m">5.599 × 13.274 px</td></tr>
+        <tr><td>3</td><td>über der Ofennische, +3,45 bis +4,24 m</td><td class="m">1,87 × 0,79 m</td><td class="m">13.274 × 5.599 px</td></tr>
+      </tbody>
+    </table></div>
+    <p class="fine">Ausschnitt 3 liegt quer über der Nische und ist hier hochkant gezeigt. Ab +3,59 m reicht er in die Voute und wird vor dem Druck nach der Voutengeometrie abgewickelt.</p>
+    <p>Für die Farbigkeit gibt es zwei Herleitungen. Variante A folgt der Fotoanalyse in Station 8, die vom Raum ausgeht, wie er 1924 aussah. Variante B folgt den NCS-Angaben und der Skizze der Restaurierung, die vom Befund an der Wand ausgehen. Beide liegen auf derselben Vektorgeometrie und lassen sich unten im Wandbild und im 3D-Raum vergleichen.</p>
+    <p>Daraus sind zwei Entwürfe für die ganze Abwicklung entstanden, Blütenalphabet und handgemalt, jeder in beiden Farbwelten. Sie stehen unten in <a href="#kachelstreifen">Station 6</a>.</p>
+  </div>
+  <div class="vars">
+    <div class="fa-var"><span>Variante A – Fotoanalyse</span>Palette nach dem Hochzeitsfoto 1924</div>
+    <div class="va-cmp-wrap">
+      <div>
+        <div class="cmpslide va-cmp" id="vbCmp" style="--p:50%">
+          <img src="img/varB-cmp-rekonstruktion.jpg" alt="Rekonstruktion des Ausschnitts in Variante A: ochsenblutroter Grund, schwarzbraune Stämme, Wolkenblüten mit chamoisfarbenen C-Bögen und resedagrünen Blättern" width="795" height="1841" loading="lazy">
+          <div class="cs-before"><img src="img/varA-cmp-original.jpg" alt="" width="795" height="1841" loading="lazy"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Vergleich Originalausschnitt 1924 und Rekonstruktion Variante A: Regler schieben">
+          <div class="cs-line"><i aria-hidden="true">↔</i></div>
+          <span class="cs-tag cs-l">Original 1924</span><span class="cs-tag cs-r">Rekonstruktion</span>
+        </div>
+        <figcaption>Regler ziehen: links der Originalausschnitt, rechts die Rekonstruktion in Variante A</figcaption>
+      </div>
+      <div class="va-cmp-text">
+        <p class="kicker">Originalausschnitt und Rekonstruktion</p>
+        <p>Variante A ist dieselbe Ausarbeitung wie Variante B, umgefärbt in die Palette der Fotoanalyse aus Station 8. Formen, Pinselspuren und Hell-Dunkel bleiben dabei erhalten.</p>
+      </div>
+    </div>
+    <p class="varA-lead">Ochsenblutrot bildet den Grund, Schwarzbraun die Stämme. Die Blüten sind innen überwiegend in Ochsenblut gehalten, mit rund 30 % grünen Schwüngen und rund 10 % Schwarzbraun als Akzent, der den chamoisfarbenen C-Bögen folgt. Links steht der Originalausschnitt in dieser Farbigkeit, rechts das Wandbild auf 1,60 m Breite, nach links und rechts um je 30 cm erweitert.</p>
+    <div class="varA-pair">
+      <figure><button class="zoom zoom-x" type="button" data-cap="Originalausschnitt · Variante A – Fotoanalyse" aria-label="Originalausschnitt Variante A vergrößern"><img src="img/varB-ausschnitt.jpg" alt="Originalausschnitt in Variante A: ochsenblutroter Grund, schwarzbraune Stämme, Wolkenblüten innen in Ochsenblut mit grünen Schwüngen und chamoisfarbenen C-Bögen" width="815" height="1928" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Originalausschnitt</b> · Variante A</figcaption></figure>
+      <figure><button class="zoom zoom-x" type="button" data-cap="Wandbild 160 × 237 cm, links und rechts um je 30 cm erweitert · Variante A – Fotoanalyse" aria-label="Wandbild 160 × 237 cm Variante A vergrößern"><img src="img/varB-wandbild-160.jpg" alt="Wandbild in Variante A auf 1,60 m Breite: Bäume und Wolkenblüten auf ochsenblutrotem Grund" width="591" height="875" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Wandbild 160 × 237 cm</b> · links und rechts um je 30 cm erweitert</figcaption></figure>
+    </div>
+    <section class="ncs fa-sec" id="faSec" aria-labelledby="faTitle">
+      <div class="ncs-head">
+        <div><span class="cw-label">Hochzeitsfoto 1924 · Ochsenblutrot als Grund, Grün und Chamois im Motiv</span><h3 id="faTitle" class="r3-title">Variante A – Fotoanalyse</h3></div>
+        <button class="cta" type="button" id="faApply">Im Wandbild und 3D-Raum ansehen <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="ncs-cards fa-cards" id="faCards"></div>
+      <p class="fine ncs-note">Bildschirmfarben aus der Fotoanalyse (Station 8), RAL ist der nächstliegende Ton aus RAL Classic. Die Helligkeit jedes Tons ist durch das Foto belegt, Farbton und Sättigung sind begründete Annahme. Adern, Innenwolke, zweite Kontur und Akzent sind aus den vier Tönen abgeleitet, der Akzent nach dem Rostrot im Befund.</p>
+    </section>
+    <div class="fa-var"><span>Variante B – NCS Orientierung</span>Skizze und NCS-Angaben der Restaurierung</div>
+    <div class="va-cmp-wrap">
+      <div>
+        <div class="cmpslide va-cmp" id="vaCmp" style="--p:50%">
+          <img src="img/varA-cmp-rekonstruktion.jpg" alt="Rekonstruktion des Ausschnitts in Variante B: blauer Grund, rotbraune Stämme, Wolkenblüten in Rot, Grün und Chamois" width="795" height="1841" loading="lazy">
+          <div class="cs-before"><img src="img/varA-cmp-original.jpg" alt="" width="795" height="1841" loading="lazy"></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Vergleich Originalausschnitt 1924 und Rekonstruktion Variante B: Regler schieben">
+          <div class="cs-line"><i aria-hidden="true">↔</i></div>
+          <span class="cs-tag cs-l">Original 1924</span><span class="cs-tag cs-r">Rekonstruktion</span>
+        </div>
+        <figcaption>Regler ziehen: links der Originalausschnitt, rechts die Rekonstruktion in Variante B</figcaption>
+      </div>
+      <div class="va-cmp-text">
+        <p class="kicker">Originalausschnitt und Rekonstruktion</p>
+        <p>Der Originalausschnitt aus dem Foto von 1924 und seine Rekonstruktion in Variante B liegen deckungsgleich übereinander. Mit dem Regler lässt sich prüfen, wie genau Stämme, Blüten und C-Bögen dem Original folgen.</p>
+      </div>
+    </div>
+    <p class="varA-lead">Die erste Ausarbeitung von Variante B zeigt einen blauen Grund nach den NCS-Angaben, Stämme und Blüten in rötlichen Tönen, dazu Grün und Chamois. Links steht der Originalausschnitt in dieser Farbigkeit. Rechts ist das Wandbild auf 1,60 m Breite angelegt, dafür ist der Ausschnitt nach links und rechts um je 30 cm erweitert.</p>
+    <div class="varA-pair">
+      <figure><button class="zoom zoom-x" type="button" data-cap="Originalausschnitt · Variante B – NCS Orientierung" aria-label="Originalausschnitt vergrößern"><img src="img/varA-ausschnitt.jpg" alt="Originalausschnitt aus dem Foto 1924 in Variante B: blauer Grund, rotbraune Stämme, Wolkenblüten in Rot, Grün und Chamois" width="815" height="1928" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Originalausschnitt</b> · Variante B</figcaption></figure>
+      <figure><button class="zoom zoom-x" type="button" data-cap="Wandbild 160 × 237 cm, links und rechts um je 30 cm erweitert · Variante B – NCS Orientierung" aria-label="Wandbild 160 × 237 cm vergrößern"><img src="img/varA-wandbild-160.jpg" alt="Wandbild in Variante B auf 1,60 m Breite: der Ausschnitt nach links und rechts um je 30 cm mit Bäumen und Wolkenblüten erweitert" width="591" height="875" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Wandbild 160 × 237 cm</b> · links und rechts um je 30 cm erweitert</figcaption></figure>
+    </div>
+    <section class="ncs" id="ncs" aria-labelledby="ncsTitle">
+      <div class="ncs-head">
+        <div><span class="cw-label">Blau als Grund, Rotbraun und Grün im Motiv</span><h3 id="ncsTitle" class="r3-title">Variante B – NCS Orientierung</h3></div>
+        <button class="cta" type="button" id="ncsApply">Im Wandbild und 3D-Raum ansehen <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="ncs-cards" id="ncsCards"></div>
+      <div class="ncs-contour" role="group" aria-label="Blütenkonturen">
+        <span class="nc-label">Blütenkonturen, ergänzend denkbar</span>
+        <button type="button" data-ct="creme" aria-pressed="true"><i style="background:#ecd2ab"></i><i style="background:#c99a70"></i>Creme</button>
+        <button type="button" data-ct="ocker" aria-pressed="false"><i style="background:#d4a24c"></i><i style="background:#a8762f"></i>Ocker</button>
+        <span class="nc-help">Wirkt sofort im Wandbild und im 3D-Raum, wenn Variante B gewählt ist.</span>
+      </div>
+      <p class="fine ncs-note">Die Bildschirmfarben sind aus den NCS-Codes angenähert, RAL ist der nächstliegende Ton aus RAL Classic. Verbindlich ist das NCS-Farbmuster; vor der Produktion am Original-Farbfächer abgleichen. Hellere und dunklere Töne im Motiv (Adern, Blütenrot, cremefarbene Konturen) sind nach der Skizze aus den drei Farben abgeleitet.</p>
+    </section>
+  </div>
+
+
+  <!-- 06 · Zwei Entwürfe zur Formsprache -->
+  <div class="full ks ks5b" id="kachelstreifen">
+    <div class="ks5b-head">
+      <div class="when ks5b-when"><span class="ks5b-num">06</span><span class="date">12/2026</span></div>
+      <div class="body">
+        <h2>Zwei Entwürfe zur Formsprache</h2>
+        <p class="ks-lead">Diese Entwürfe dienen der Findung der Form- und Farbsprache. Die Formenbibliothek wird erweitert: Es entstehen weitere Blüten, darunter kleine Knospen, mittlere und große Blüten.</p>
+      </div>
+    </div>
+      <div class="ks-wide">
+        <div class="ks-intro2">
+          <div class="ks-txt">
+            <p>Aus den Ausschnitten sind zwei Entwürfe für die ganze Fläche entstanden: Wand B, Decke und Wand D als ein durchgehender Streifen, so wie ihn die Gesamtabwicklung ausklappt. Jeder Entwurf liegt in beiden Farbwelten vor. Die Verteilung der Blüten ist je Entwurf einmal festgelegt (Seed 1924). Farbwelt A und B teilen sie, nur die Farben wechseln. Unten lässt sich der Streifen in jeder Fassung ansehen, darüber steht ein Ausschnitt aus der Probe 1 × 1 m in allen vier Fassungen.</p>
+            <p>Wie im Wandbild von 1924 berühren sich die Blüten nicht. Geprüft wird die echte Umrissform jeder Blüte, dazwischen bleiben mindestens 20 mm Grund. Die Stämme wachsen von den Pfeilern zu den Stielansätzen der Blüten. Fenster und Türen sind ausgespart.</p>
+          </div>
+          <table class="ks-cmpt">
+            <thead><tr><th></th><th><span class="ks-n">1</span><em>Entwurf 1</em>Blütenalphabet</th><th><span class="ks-n">2</span><em>Entwurf 2</em>Handgemalt</th></tr></thead>
+            <tbody>
+              <tr><th>Formen</th><td>21 Blüten des Blütenalphabets, nach Befund</td><td>19 gemalte Blüten, gespiegelt 38</td></tr>
+              <tr><th>Blüten</th><td>1.094 · 276 groß, 325 mittel, 493 klein</td><td>1.103 · Anteile 45 / 35 / 15 / 5 %</td></tr>
+              <tr><th>Größen</th><td>38 / 33 / 25 cm</td><td>12 bis 43 cm in vier Klassen</td></tr>
+              <tr><th>Grund</th><td>flach, Adernnetz</td><td>gemalte Textur, Pinselschwünge</td></tr>
+            </tbody>
+          </table>
+        </div>
+      <div class="ks-mx" id="ksMx">
+        <div class="ks-row"><div class="ks-eh"><span class="ks-n ks-n-h">1</span><b>Entwurf 1</b> Blütenalphabet</div>
+        <figure class="ks-cell" data-l="Entwurf 1 · A"><div class="ks-fh"><i class="ks-dot" style="background:#843832"></i>Farbwelt A · Fotoanalyse</div><button class="zoom-x ks-tl" type="button" data-cap="Probe 1 × 1 m · Wand B · 1:1 · Entwurf 1 Blütenalphabet · Farbwelt A · Fotoanalyse" aria-label="Probe, Entwurf 1, Farbwelt A · Fotoanalyse vergrößern"><img src="img/ks/e1-a-k2.jpg" alt="Probe 1 × 1 m, Entwurf 1 Blütenalphabet, Farbwelt A · Fotoanalyse" width="1152" height="1611" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢</span></button></figure>
+        <figure class="ks-cell" data-l="Entwurf 1 · B"><div class="ks-fh"><i class="ks-dot" style="background:#2b5394"></i>Farbwelt B · NCS</div><button class="zoom-x ks-tl" type="button" data-cap="Probe 1 × 1 m · Wand B · 1:1 · Entwurf 1 Blütenalphabet · Farbwelt B · NCS" aria-label="Probe, Entwurf 1, Farbwelt B · NCS vergrößern"><img src="img/ks/e1-b-k2.jpg" alt="Probe 1 × 1 m, Entwurf 1 Blütenalphabet, Farbwelt B · NCS" width="1152" height="1611" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢</span></button></figure>
+        </div>
+        <div class="ks-row"><div class="ks-eh"><span class="ks-n ks-n-h">2</span><b>Entwurf 2</b> Handgemalt</div>
+        <figure class="ks-cell" data-l="Entwurf 2 · A"><div class="ks-fh"><i class="ks-dot" style="background:#783a34"></i>Farbwelt A · Fotoanalyse</div><button class="zoom-x ks-tl" type="button" data-cap="Probe 1 × 1 m · Wand B · 1:1 · Entwurf 2 Handgemalt · Farbwelt A · Fotoanalyse" aria-label="Probe, Entwurf 2, Farbwelt A · Fotoanalyse vergrößern"><img src="img/ks/e2-a-k2.jpg" alt="Probe 1 × 1 m, Entwurf 2 Handgemalt, Farbwelt A · Fotoanalyse" width="1152" height="1611" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢</span></button></figure>
+        <figure class="ks-cell" data-l="Entwurf 2 · B"><div class="ks-fh"><i class="ks-dot" style="background:#2b5394"></i>Farbwelt B · NCS</div><button class="zoom-x ks-tl" type="button" data-cap="Probe 1 × 1 m · Wand B · 1:1 · Entwurf 2 Handgemalt · Farbwelt B · NCS" aria-label="Probe, Entwurf 2, Farbwelt B · NCS vergrößern"><img src="img/ks/e2-b-k2.jpg" alt="Probe 1 × 1 m, Entwurf 2 Handgemalt, Farbwelt B · NCS" width="1152" height="1611" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢</span></button></figure>
+        </div>
+      </div>
+      <div class="ks-below">
+      <figure class="ks-one">
+        <div class="ks-sw-ctrl">
+          <div class="seg" role="group" aria-label="Entwurf"><button type="button" data-ke="e1" aria-pressed="true">Entwurf 1</button><button type="button" data-ke="e2" aria-pressed="false">Entwurf 2</button></div>
+          <div class="seg" role="group" aria-label="Farbwelt"><button type="button" data-kf="a" aria-pressed="true"><i class="ks-dot" style="background:#843832"></i>A</button><button type="button" data-kf="b" aria-pressed="false"><i class="ks-dot" style="background:#2b5394"></i>B</button></div>
+        </div>
+        <button class="zoom-x ks-st" type="button" id="ksOne" data-cap="Kachelstreifen · Entwurf 1 Blütenalphabet · Farbwelt A · Fotoanalyse" aria-label="Kachelstreifen vergrößern"><img id="ksOneImg" src="img/ks/e1-a.jpg" alt="Kachelstreifen Entwurf 1 Blütenalphabet, Farbwelt A: oben Wand B auf dem Kopf, Mitte Decke, unten Wand D, Öffnungen weiß ausgespart" width="1300" height="2611"><img class="ks-hl" src="img/ks/hilfslinien.png" alt="" width="1300" height="2611"><svg class="ks-svg" viewBox="0 0 2647 5318" preserveAspectRatio="none" aria-hidden="true"><g class="sel"><rect x="858.5" y="1043.3" width="165.6" height="231.6"/><circle cx="1090" cy="1159" r="70"/><text x="1090" y="1159">1</text></g></svg></button>
+        <figcaption id="ksOneCap">Entwurf 1 · Blütenalphabet · Farbwelt A · Wand B auf dem Kopf, Decke, Wand D · 6.724 × 13.507 mm</figcaption>
+      </figure>
+      <div class="ks-side">
+      <div class="ks-ctrl">
+        <div class="seg" role="group" aria-label="Ebenen"><button type="button" id="ksHlBtn" aria-pressed="true">Hilfslinien</button></div>
+        <ul class="ks-key" id="ksKey">
+          <li><i class="op"></i>Öffnungen, ausgespart</li>
+          <li><i style="background:#00a0e0"></i>Vouten</li>
+          <li><i style="background:#f00080"></i>Flächen und Beschnitt</li>
+          <li><i class="tri"></i>Stammfüße</li>
+          <li><b class="ks-n s">1</b>Probe 1 × 1 m</li>
+        </ul>
+        <span class="ks-hint">Jedes Bild öffnet sich per Klick groß.</span>
+      </div>
+      </div>
+      </div>
+      </div>
+  </div>
+
+  <div class="full ex" id="explorer">
+    <div class="cw-bar" role="group" aria-label="Farbwelt wählen">
+      <div class="cw-lead"><span class="cw-label">Farbwelt wählen</span><span class="cw-count" id="cwCount">01 / 05</span><span class="cw-help">↓ Farbfeld anklicken, um das Wandbild in dieser Farbwelt zu sehen</span></div>
+      <div class="cw-modes" role="group" aria-label="Farbwerte anzeigen als"><span>Werte</span><button type="button" data-mode="rgb" aria-pressed="true">HEX / RGB</button><button type="button" data-mode="cmyk" aria-pressed="false">CMYK</button><button type="button" data-mode="ral" aria-pressed="false">RAL</button></div>
+      <div class="cw-chips" id="cwChips"></div>
+      <div class="mixer" id="mixer">
+        <div class="mx-head"><span class="cw-label">Farbschieber</span><span class="mx-help">Regler ziehen, um stufenlos zwischen den Farbwelten zu mischen</span><strong id="mxName">türkis-rot</strong></div>
+        <div class="mx-track"><input type="range" id="mx" min="0" max="400" step="1" value="0" aria-label="Farbschieber zwischen den Farbwelten" aria-valuetext="türkis-rot"></div>
+        <div class="mx-ticks" id="mxTicks" aria-hidden="true"></div>
+        <ul class="mx-sw" id="mxSw"></ul>
+      </div>
+      <button class="cw-next" type="button" id="cwNext">Nächste <span aria-hidden="true">→</span></button>
+    </div>
+
+    <section class="room3d" id="room3d" aria-labelledby="r3Title">
+      <div class="r3-head">
+        <div><span class="cw-label">Raum 104 in 3D · 360°</span><h3 id="r3Title" class="r3-title">Im Raum umsehen: <span id="r3Name">türkis-rot</span></h3></div>
+        <p class="r3-hint">360°-Rad in der Mitte drehen oder im Bild ziehen · Mausrad oder zwei Finger zum Zoomen · Farbfeld oder Farbschieber oben wählen, der Raum färbt sich mit.</p>
+      </div>
+      <div class="r3-stage" id="r3Stage"></div>
+      <div class="r3-ctrl" role="group" aria-label="Blickrichtung">
+        <button type="button" id="r3Auto" aria-pressed="true">Rundumblick stoppen</button>
+        <span class="r3-sep" aria-hidden="true"></span>
+        <button type="button" data-r3view="b">Wand B</button><button type="button" data-r3view="c">Wand C</button><button type="button" data-r3view="d">Wand D</button><button type="button" data-r3view="decke">Decke</button>
+      </div>
+      <p class="fine r3-note">Vereinfachtes Modell nach H44-715: Wände und Vouten als ebene Flächen, Wand C mit Laibungen leicht gestaucht, zu R102 offen (einfarbig dargestellt). Parkett nach Grundriss und Detail H44-613 angenähert.</p>
+    </section>
+
+    <div class="sheets" role="tablist" aria-label="Planblätter">
+      <button role="tab" id="tab1" aria-controls="blatt1" aria-selected="true"><i>1</i><span><b>Gesamtabwicklung</b><em>M 1:25</em></span></button>
+      <button role="tab" id="tab2" aria-controls="blatt2" aria-selected="false" tabindex="-1"><i>2</i><span><b>Wände und Decke</b><em>Ansicht von innen</em></span></button>
+      <button role="tab" id="tab3" aria-controls="blatt3" aria-selected="false" tabindex="-1"><i>3</i><span><b>Musterelemente</b><em>M 1:5</em></span></button>
+      <button role="tab" id="tab4" aria-controls="blatt4" aria-selected="false" tabindex="-1"><i>4</i><span><b>Farbwelten</b><em>Vergleich</em></span></button>
+    </div>
+
+    <!-- Blatt 1 -->
+    <section class="sheet" role="tabpanel" id="blatt1" aria-labelledby="tab1">
+      <div class="viewer tall-v">
+        <button class="zoom" type="button" aria-label="Gesamtabwicklung vergrößern"><img id="img-gesamt" data-k="gesamt" alt="Gesamtabwicklung: Deckenspiegel in der Mitte, Wände B, C und D nach außen geklappt" width="2200" height="2395"></button>
+        <span class="hint">Zum Vergrößern klicken</span>
+      </div>
+      <aside class="side">
+        <p class="kicker">Blatt 1 · Gesamtabwicklung</p>
+        <h3 class="side-h">Der ganze Raum auf einem Blatt</h3>
+        <p>Die Decke liegt in der Mitte, die Wände sind mit ihren Vouten nach außen geklappt. So ist zu sehen, wie die Stämme vom Fußboden aufsteigen und ohne Bruch in den Blütenhimmel übergehen.</p>
+        <p>Oben liegt Wand B mit F-O-104, Ta-104-1 und F-O-103, rechts Wand C mit dem Durchbruch zu R107, unten Wand D mit T-104-1. Links stehen die beiden Bogenlaibungen.</p>
+        <div class="tbl"><table>
+          <thead><tr><th>Fläche</th><th>Maß abgewickelt</th><th>Voute</th></tr></thead>
+          <tbody>
+            <tr><td>Wand B</td><td class="m">6.624 × 4.256</td><td class="m">669</td></tr>
+            <tr><td>Wand C</td><td class="m">6.250 × 4.229</td><td class="m">774</td></tr>
+            <tr><td>Wand D</td><td class="m">6.624 × 4.227</td><td class="m">617</td></tr>
+            <tr><td>Decke</td><td class="m">6.213 × 4.924</td><td class="m">–</td></tr>
+          </tbody>
+        </table></div>
+        <p class="fine">Maße in mm, zuzüglich 50 mm Beschnitt.</p>
+        <button class="cta ghost" type="button" data-go="2">Wände einzeln ansehen <span aria-hidden="true">→</span></button>
+      </aside>
+    </section>
+
+    <!-- Blatt 2 -->
+    <section class="sheet" role="tabpanel" id="blatt2" aria-labelledby="tab2" hidden>
+      <div class="viewer">
+        <div class="seg" role="group" aria-label="Fläche wählen" id="segWall"></div>
+        <button class="zoom" type="button" aria-label="Fläche vergrößern" id="wallZoom"><img id="img-wall" alt=""></button>
+        <div class="pair" id="wallPair" hidden>
+          <button class="zoom" type="button" aria-label="Bogenlaibung F-O-104 vergrößern"><img data-k="l104" alt="Bogenlaibung F-O-104" width="640" height="1420"></button>
+          <button class="zoom" type="button" aria-label="Bogenlaibung F-O-103 vergrößern"><img data-k="l103" alt="Bogenlaibung F-O-103" width="570" height="1409"></button>
+        </div>
+      </div>
+      <aside class="side">
+        <p class="kicker">Blatt 2 · <span id="wallKicker"></span></p>
+        <h3 class="side-h" id="wallTitle"></h3>
+        <p class="dim" id="wallDim"></p>
+        <p id="wallText"></p>
+        <p class="fine">Die Abwicklungen sind Ansichten von innen. Öffnungen sind mit 50 mm Beschnitt ausgespart, die Laibungen in die Nische eingeklappt.</p>
+      </aside>
+    </section>
+
+    <!-- Blatt 3 -->
+    <section class="sheet" role="tabpanel" id="blatt3" aria-labelledby="tab3" hidden>
+      <div class="viewer motif-v">
+        <button class="zoom" type="button" aria-label="Motiv vergrößern"><img id="img-motif" alt="" width="1100" height="1562"></button>
+        <div class="thumbs" role="group" aria-label="Motiv wählen" id="motifThumbs"></div>
+      </div>
+      <aside class="side">
+        <p class="kicker">Blatt 3 · Musterelemente nach Befund</p>
+        <h3 class="side-h" id="motifTitle"></h3>
+        <p class="dim" id="motifDim"></p>
+        <p id="motifText"></p>
+        <ol class="build">
+          <li><b>Außenwolke</b> 5–6 runde Lappen und 2 Kelchlappen</li>
+          <li><b>C-Bögen</b> heller Pinselbogen je Lappen, spitz auslaufend</li>
+          <li><b>Konturen</b> dunkel innen, sparsam eine zweite helle</li>
+          <li><b>Innenwolke</b> 3–4 Lappen mit Doppelkontur</li>
+          <li><b>Herz</b> Schnecke, Kelchbögen, roter Akzentfleck</li>
+        </ol>
+        <p class="fine">Stämme 5,5–12 cm, Äste 2–5 cm. Der Grund ist ein Adernnetz mit Zellen um 17 cm.</p>
+      </aside>
+    </section>
+
+    <!-- Blatt 4 -->
+    <section class="sheet" role="tabpanel" id="blatt4" aria-labelledby="tab4" hidden>
+      <div class="cmp" id="cmpGrid"></div>
+      <p class="fine cmp-note">CMYK: umgerechnet für Offsetdruck auf gestrichenem Papier (FOGRA39, ISO Coated v2). RAL: nächstliegender Farbton aus RAL Classic, ΔE gibt den Abstand an (unter 2 kaum sichtbar, über 5 deutlich). Alle Werte sind Näherungen und vor der Produktion am Farbfächer zu prüfen.</p>
+      <p class="fine cmp-note">Ausschnitt Wand B, Achse A bis Pfeiler neben Ta-104-1, ab +1,30 m bis Deckenkante, M 1:20. Alle Farbwelten nutzen dieselbe Vektorgeometrie. Im SVG ist jede Farbe eine eigene Klasse.</p>
+    </section>
+  </div>
+
+  <div class="lightbox" id="lb" hidden role="dialog" aria-modal="true" aria-label="Vergrößerte Ansicht">
+    <div class="lb-bar"><span id="lbCap"></span><span class="lb-actions"><span class="lb-nav" id="lbNav" hidden><button type="button" id="lbPrev" aria-label="Vorheriges Bild">←</button><button type="button" id="lbNext" aria-label="Nächstes Bild">→</button></span><button type="button" id="lbZoom">Originalgröße</button><button type="button" id="lbClose" aria-label="Schließen">✕</button></span></div>
+    <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  </div>
+</section>
+
+
+<!-- 7 · Farbstudien -->
 <section class="station" id="farbe">
-  <div class="when"><b>Station 5</b><span class="date">09/2026</span></div>
+  <div class="when"><b>Station 7</b><span class="date">09/2026</span></div>
   <div class="body">
     <h2>Farbstudien auf dem historischen Foto</h2>
     <p>Um die Wirkung im Raum zu beurteilen, wurde das Motiv in Collagen direkt auf das Hochzeitsfoto gelegt. So lassen sich Farbstimmungen im originalen Umfeld aus Kronleuchter, Bleiglas und Bilderrahmen vergleichen.</p>
@@ -808,14 +1333,14 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
   </div>
 </section>
 
-<!-- 6 · Farbanalyse -->
+<!-- 8 · Farbanalyse -->
 <section class="station" id="farbanalyse">
-  <div class="when"><b>Station 6</b><span class="date">10/2026</span></div>
+  <div class="when"><b>Station 8</b><span class="date">10/2026</span></div>
   <div class="body">
     <h2>Welche Farben zeigt das Schwarzweißfoto?</h2>
     <p>Das Hochzeitsfoto ist die einzige Quelle, die den Raum als Ganzes zeigt. Graustufen enthalten keine Farbe, aber zwei Informationen, die sich auswerten lassen: wie hell die Musterteile im Verhältnis zueinander sind, und wie das Aufnahmematerial von 1924 Farben in Grau übersetzt hat. Zusammen grenzen sie die ursprüngliche Farbigkeit deutlich ein.</p>
     <p>Ausgewertet wurde der hochaufgelöste Scan (TIF, 300 dpi) an drei Wandstellen. Die Belichtung wurde vorher ausgeglichen, damit der Lichtabfall zu den Raumecken das Ergebnis nicht verfälscht.</p>
-    <p>Die Fotoanalyse ist eine zweite, unabhängige Herleitung neben den NCS-Angaben und der Skizze der Restaurierung. Diese gehen vom Befund an der Wand aus, die Fotoanalyse vom Raum, wie er 1924 aussah. In Station 7 stehen beide Varianten nebeneinander und lassen sich im Wandbild und im 3D-Raum vergleichen.</p>
+    <p>Die Fotoanalyse ist eine zweite, unabhängige Herleitung neben den NCS-Angaben und der Skizze der Restaurierung. Diese gehen vom Befund an der Wand aus, die Fotoanalyse vom Raum, wie er 1924 aussah. In Station 5 stehen beide Varianten nebeneinander und lassen sich im Wandbild und im 3D-Raum vergleichen.</p>
 
     <div class="fa-step"><i>1</i><h3>Die Tonleiter der Wand</h3></div>
     <p>Die Wandflächen zerfallen in vier klar getrennte Grautöne. Zum Vergleich auf derselben Skala von 0 bis 255: das Papier im Rahmen am Pfeiler ≈ 150, das weiße Kinderkleid ≈ 235, der schwarze Anzug ≈ 20.</p>
@@ -940,216 +1465,9 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
   </div>
 </section>
 
-<!-- 6 -->
-<section class="station" id="ergebnis">
-  <div class="when"><b>Station 7</b></div>
-  <div class="body">
-    <h2>Erste Skizze des Musterverlaufs</h2>
-    <p>Grundlage für die Reproduktion als Digitaldruck sind drei Ausschnitte aus dem Foto von 1924. Sie wurden nachgeschärft und per Bildabgleich im Foto verortet. Jeder Ausschnitt zeigt eine Fläche von 0,79 × 1,87 m auf Wand B in doppelter Fotoauflösung. Aus ihnen werden die Druckvorlagen in Originalgröße nachempfunden, formtreu zum Foto, aber mit flach gemalten Farbflächen statt errechneter Fotopixel.</p>
-    <div class="grid g3 repro">
-      <figure><img src="img/repro-ausschnitt-1.jpg" alt="Ausschnitt 1 aus dem Foto 1924: aufsteigender Stamm mit großen, mehrfach konturierten Wolkenblüten" width="426" height="1010" loading="lazy"><figcaption><b>Ausschnitt 1</b> · links neben der Ofennische</figcaption></figure>
-      <figure><img src="img/repro-ausschnitt-2.jpg" alt="Ausschnitt 2 aus dem Foto 1924: verzweigter Stamm, dicht mit Wolkenblüten besetzt" width="426" height="1010" loading="lazy"><figcaption><b>Ausschnitt 2</b> · rechts neben der Ofennische, über der Tür</figcaption></figure>
-      <figure><img src="img/repro-ausschnitt-3.jpg" alt="Ausschnitt 3 aus dem Foto 1924: Wolkenblüten über der Ofennische, hochkant dargestellt" width="426" height="1010" loading="lazy"><figcaption><b>Ausschnitt 3</b> · über der Ofennische, hochkant dargestellt</figcaption></figure>
-    </div>
-    <div class="tbl" style="margin-top:24px"><table>
-      <thead><tr><th>Ausschnitt</th><th>Lage auf Wand B</th><th>Fläche</th><th>Druckdaten bei 180 dpi</th></tr></thead>
-      <tbody>
-        <tr><td>1</td><td>links neben der Ofennische</td><td class="m">0,79 × 1,87 m</td><td class="m">5.599 × 13.274 px</td></tr>
-        <tr><td>2</td><td>rechts neben der Ofennische, über der Tür</td><td class="m">0,79 × 1,87 m</td><td class="m">5.599 × 13.274 px</td></tr>
-        <tr><td>3</td><td>über der Ofennische, +3,45 bis +4,24 m</td><td class="m">1,87 × 0,79 m</td><td class="m">13.274 × 5.599 px</td></tr>
-      </tbody>
-    </table></div>
-    <p class="fine">Ausschnitt 3 liegt quer über der Nische und ist hier hochkant gezeigt. Ab +3,59 m reicht er in die Voute und wird vor dem Druck nach der Voutengeometrie abgewickelt.</p>
-    <p>Für die Farbigkeit gibt es zwei Herleitungen. Variante A folgt der Fotoanalyse in Station 6, die vom Raum ausgeht, wie er 1924 aussah. Variante B folgt den NCS-Angaben und der Skizze der Restaurierung, die vom Befund an der Wand ausgehen. Beide liegen auf derselben Vektorgeometrie und lassen sich unten im Wandbild und im 3D-Raum vergleichen.</p>
-  </div>
-  <div class="vars">
-    <div class="fa-var"><span>Variante A – Fotoanalyse</span>Palette nach dem Hochzeitsfoto 1924</div>
-    <div class="va-cmp-wrap">
-      <div>
-        <div class="cmpslide va-cmp" id="vbCmp" style="--p:50%">
-          <img src="img/varB-cmp-rekonstruktion.jpg" alt="Rekonstruktion des Ausschnitts in Variante A: ochsenblutroter Grund, schwarzbraune Stämme, Wolkenblüten mit chamoisfarbenen C-Bögen und resedagrünen Blättern" width="795" height="1841" loading="lazy">
-          <div class="cs-before"><img src="img/varA-cmp-original.jpg" alt="" width="795" height="1841" loading="lazy"></div>
-          <input type="range" min="0" max="100" value="50" aria-label="Vergleich Originalausschnitt 1924 und Rekonstruktion Variante A: Regler schieben">
-          <div class="cs-line"><i aria-hidden="true">↔</i></div>
-          <span class="cs-tag cs-l">Original 1924</span><span class="cs-tag cs-r">Rekonstruktion</span>
-        </div>
-        <figcaption>Regler ziehen: links der Originalausschnitt, rechts die Rekonstruktion in Variante A</figcaption>
-      </div>
-      <div class="va-cmp-text">
-        <p class="kicker">Originalausschnitt und Rekonstruktion</p>
-        <p>Variante A ist dieselbe Ausarbeitung wie Variante B, umgefärbt in die Palette der Fotoanalyse aus Station 6. Formen, Pinselspuren und Hell-Dunkel bleiben dabei erhalten.</p>
-      </div>
-    </div>
-    <p class="varA-lead">Ochsenblutrot bildet den Grund, Schwarzbraun die Stämme. Die Blüten sind innen überwiegend in Ochsenblut gehalten, mit rund 30 % grünen Schwüngen und rund 10 % Schwarzbraun als Akzent, der den chamoisfarbenen C-Bögen folgt. Links steht der Originalausschnitt in dieser Farbigkeit, rechts das Wandbild auf 1,60 m Breite, nach links und rechts um je 30 cm erweitert.</p>
-    <div class="varA-pair">
-      <figure><button class="zoom zoom-x" type="button" data-cap="Originalausschnitt · Variante A – Fotoanalyse" aria-label="Originalausschnitt Variante A vergrößern"><img src="img/varB-ausschnitt.jpg" alt="Originalausschnitt in Variante A: ochsenblutroter Grund, schwarzbraune Stämme, Wolkenblüten innen in Ochsenblut mit grünen Schwüngen und chamoisfarbenen C-Bögen" width="815" height="1928" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Originalausschnitt</b> · Variante A</figcaption></figure>
-      <figure><button class="zoom zoom-x" type="button" data-cap="Wandbild 160 × 237 cm, links und rechts um je 30 cm erweitert · Variante A – Fotoanalyse" aria-label="Wandbild 160 × 237 cm Variante A vergrößern"><img src="img/varB-wandbild-160.jpg" alt="Wandbild in Variante A auf 1,60 m Breite: Bäume und Wolkenblüten auf ochsenblutrotem Grund" width="591" height="875" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Wandbild 160 × 237 cm</b> · links und rechts um je 30 cm erweitert</figcaption></figure>
-    </div>
-    <section class="ncs fa-sec" id="faSec" aria-labelledby="faTitle">
-      <div class="ncs-head">
-        <div><span class="cw-label">Hochzeitsfoto 1924 · Ochsenblutrot als Grund, Grün und Chamois im Motiv</span><h3 id="faTitle" class="r3-title">Variante A – Fotoanalyse</h3></div>
-        <button class="cta" type="button" id="faApply">Im Wandbild und 3D-Raum ansehen <span aria-hidden="true">→</span></button>
-      </div>
-      <div class="ncs-cards fa-cards" id="faCards"></div>
-      <p class="fine ncs-note">Bildschirmfarben aus der Fotoanalyse (Station 6), RAL ist der nächstliegende Ton aus RAL Classic. Die Helligkeit jedes Tons ist durch das Foto belegt, Farbton und Sättigung sind begründete Annahme. Adern, Innenwolke, zweite Kontur und Akzent sind aus den vier Tönen abgeleitet, der Akzent nach dem Rostrot im Befund.</p>
-    </section>
-    <div class="fa-var"><span>Variante B – NCS Orientierung</span>Skizze und NCS-Angaben der Restaurierung</div>
-    <div class="va-cmp-wrap">
-      <div>
-        <div class="cmpslide va-cmp" id="vaCmp" style="--p:50%">
-          <img src="img/varA-cmp-rekonstruktion.jpg" alt="Rekonstruktion des Ausschnitts in Variante B: blauer Grund, rotbraune Stämme, Wolkenblüten in Rot, Grün und Chamois" width="795" height="1841" loading="lazy">
-          <div class="cs-before"><img src="img/varA-cmp-original.jpg" alt="" width="795" height="1841" loading="lazy"></div>
-          <input type="range" min="0" max="100" value="50" aria-label="Vergleich Originalausschnitt 1924 und Rekonstruktion Variante B: Regler schieben">
-          <div class="cs-line"><i aria-hidden="true">↔</i></div>
-          <span class="cs-tag cs-l">Original 1924</span><span class="cs-tag cs-r">Rekonstruktion</span>
-        </div>
-        <figcaption>Regler ziehen: links der Originalausschnitt, rechts die Rekonstruktion in Variante B</figcaption>
-      </div>
-      <div class="va-cmp-text">
-        <p class="kicker">Originalausschnitt und Rekonstruktion</p>
-        <p>Der Originalausschnitt aus dem Foto von 1924 und seine Rekonstruktion in Variante B liegen deckungsgleich übereinander. Mit dem Regler lässt sich prüfen, wie genau Stämme, Blüten und C-Bögen dem Original folgen.</p>
-      </div>
-    </div>
-    <p class="varA-lead">Die erste Ausarbeitung von Variante B zeigt einen blauen Grund nach den NCS-Angaben, Stämme und Blüten in rötlichen Tönen, dazu Grün und Chamois. Links steht der Originalausschnitt in dieser Farbigkeit. Rechts ist das Wandbild auf 1,60 m Breite angelegt, dafür ist der Ausschnitt nach links und rechts um je 30 cm erweitert.</p>
-    <div class="varA-pair">
-      <figure><button class="zoom zoom-x" type="button" data-cap="Originalausschnitt · Variante B – NCS Orientierung" aria-label="Originalausschnitt vergrößern"><img src="img/varA-ausschnitt.jpg" alt="Originalausschnitt aus dem Foto 1924 in Variante B: blauer Grund, rotbraune Stämme, Wolkenblüten in Rot, Grün und Chamois" width="815" height="1928" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Originalausschnitt</b> · Variante B</figcaption></figure>
-      <figure><button class="zoom zoom-x" type="button" data-cap="Wandbild 160 × 237 cm, links und rechts um je 30 cm erweitert · Variante B – NCS Orientierung" aria-label="Wandbild 160 × 237 cm vergrößern"><img src="img/varA-wandbild-160.jpg" alt="Wandbild in Variante B auf 1,60 m Breite: der Ausschnitt nach links und rechts um je 30 cm mit Bäumen und Wolkenblüten erweitert" width="591" height="875" loading="lazy"><span class="zx-badge" aria-hidden="true">⤢ Vergrößern</span></button><figcaption><b>Wandbild 160 × 237 cm</b> · links und rechts um je 30 cm erweitert</figcaption></figure>
-    </div>
-    <section class="ncs" id="ncs" aria-labelledby="ncsTitle">
-      <div class="ncs-head">
-        <div><span class="cw-label">Blau als Grund, Rotbraun und Grün im Motiv</span><h3 id="ncsTitle" class="r3-title">Variante B – NCS Orientierung</h3></div>
-        <button class="cta" type="button" id="ncsApply">Im Wandbild und 3D-Raum ansehen <span aria-hidden="true">→</span></button>
-      </div>
-      <div class="ncs-cards" id="ncsCards"></div>
-      <div class="ncs-contour" role="group" aria-label="Blütenkonturen">
-        <span class="nc-label">Blütenkonturen, ergänzend denkbar</span>
-        <button type="button" data-ct="creme" aria-pressed="true"><i style="background:#ecd2ab"></i><i style="background:#c99a70"></i>Creme</button>
-        <button type="button" data-ct="ocker" aria-pressed="false"><i style="background:#d4a24c"></i><i style="background:#a8762f"></i>Ocker</button>
-        <span class="nc-help">Wirkt sofort im Wandbild und im 3D-Raum, wenn Variante B gewählt ist.</span>
-      </div>
-      <p class="fine ncs-note">Die Bildschirmfarben sind aus den NCS-Codes angenähert, RAL ist der nächstliegende Ton aus RAL Classic. Verbindlich ist das NCS-Farbmuster; vor der Produktion am Original-Farbfächer abgleichen. Hellere und dunklere Töne im Motiv (Adern, Blütenrot, cremefarbene Konturen) sind nach der Skizze aus den drei Farben abgeleitet.</p>
-    </section>
-    <p class="howto"><b>So wird die Farbwelt sichtbar:</b> Die Farbtöne stehen jeweils direkt bei der Variante: A nach der Fotoanalyse (Ochsenblutrot als Grund, Grün und Chamois im Motiv), B nach den NCS-Angaben (Blau als Grund, Grün und Rotbraun im Motiv). „Im Wandbild und 3D-Raum ansehen“ färbt alles in den Tönen der jeweiligen Variante. Darunter stehen fünf Farbfelder, eines für jede Farbwelt, die ersten beiden für Variante A und B. Ein Klick auf ein Farbfeld zeigt das ganze Wandbild in dieser Farbwelt: die Gesamtabwicklung, jede Wand, die Decke und die einzelnen Blüten in den Blättern 1 bis 4. Mit „Nächste →“ lassen sich alle Farbwelten nacheinander durchsehen.</p>
-  </div>
-
-  <div class="full ex" id="explorer">
-    <div class="cw-bar" role="group" aria-label="Farbwelt wählen">
-      <div class="cw-lead"><span class="cw-label">Farbwelt wählen</span><span class="cw-count" id="cwCount">01 / 05</span><span class="cw-help">↓ Farbfeld anklicken, um das Wandbild in dieser Farbwelt zu sehen</span></div>
-      <div class="cw-modes" role="group" aria-label="Farbwerte anzeigen als"><span>Werte</span><button type="button" data-mode="rgb" aria-pressed="true">HEX / RGB</button><button type="button" data-mode="cmyk" aria-pressed="false">CMYK</button><button type="button" data-mode="ral" aria-pressed="false">RAL</button></div>
-      <div class="cw-chips" id="cwChips"></div>
-      <div class="mixer" id="mixer">
-        <div class="mx-head"><span class="cw-label">Farbschieber</span><span class="mx-help">Regler ziehen, um stufenlos zwischen den Farbwelten zu mischen</span><strong id="mxName">türkis-rot</strong></div>
-        <div class="mx-track"><input type="range" id="mx" min="0" max="400" step="1" value="0" aria-label="Farbschieber zwischen den Farbwelten" aria-valuetext="türkis-rot"></div>
-        <div class="mx-ticks" id="mxTicks" aria-hidden="true"></div>
-        <ul class="mx-sw" id="mxSw"></ul>
-      </div>
-      <button class="cw-next" type="button" id="cwNext">Nächste <span aria-hidden="true">→</span></button>
-    </div>
-
-    <section class="room3d" id="room3d" aria-labelledby="r3Title">
-      <div class="r3-head">
-        <div><span class="cw-label">Raum 104 in 3D · 360°</span><h3 id="r3Title" class="r3-title">Im Raum umsehen: <span id="r3Name">türkis-rot</span></h3></div>
-        <p class="r3-hint">360°-Rad in der Mitte drehen oder im Bild ziehen · Mausrad oder zwei Finger zum Zoomen · Farbfeld oder Farbschieber oben wählen, der Raum färbt sich mit.</p>
-      </div>
-      <div class="r3-stage" id="r3Stage"></div>
-      <div class="r3-ctrl" role="group" aria-label="Blickrichtung">
-        <button type="button" id="r3Auto" aria-pressed="true">Rundumblick stoppen</button>
-        <span class="r3-sep" aria-hidden="true"></span>
-        <button type="button" data-r3view="b">Wand B</button><button type="button" data-r3view="c">Wand C</button><button type="button" data-r3view="d">Wand D</button><button type="button" data-r3view="decke">Decke</button>
-      </div>
-      <p class="fine r3-note">Vereinfachtes Modell nach H44-715: Wände und Vouten als ebene Flächen, Wand C mit Laibungen leicht gestaucht, zu R102 offen (einfarbig dargestellt). Parkett nach Grundriss und Detail H44-613 angenähert.</p>
-    </section>
-
-    <div class="sheets" role="tablist" aria-label="Planblätter">
-      <button role="tab" id="tab1" aria-controls="blatt1" aria-selected="true"><i>1</i><span><b>Gesamtabwicklung</b><em>M 1:25</em></span></button>
-      <button role="tab" id="tab2" aria-controls="blatt2" aria-selected="false" tabindex="-1"><i>2</i><span><b>Wände und Decke</b><em>Ansicht von innen</em></span></button>
-      <button role="tab" id="tab3" aria-controls="blatt3" aria-selected="false" tabindex="-1"><i>3</i><span><b>Musterelemente</b><em>M 1:5</em></span></button>
-      <button role="tab" id="tab4" aria-controls="blatt4" aria-selected="false" tabindex="-1"><i>4</i><span><b>Farbwelten</b><em>Vergleich</em></span></button>
-    </div>
-
-    <!-- Blatt 1 -->
-    <section class="sheet" role="tabpanel" id="blatt1" aria-labelledby="tab1">
-      <div class="viewer tall-v">
-        <button class="zoom" type="button" aria-label="Gesamtabwicklung vergrößern"><img id="img-gesamt" data-k="gesamt" alt="Gesamtabwicklung: Deckenspiegel in der Mitte, Wände B, C und D nach außen geklappt" width="2200" height="2395"></button>
-        <span class="hint">Zum Vergrößern klicken</span>
-      </div>
-      <aside class="side">
-        <p class="kicker">Blatt 1 · Gesamtabwicklung</p>
-        <h3 class="side-h">Der ganze Raum auf einem Blatt</h3>
-        <p>Die Decke liegt in der Mitte, die Wände sind mit ihren Vouten nach außen geklappt. So ist zu sehen, wie die Stämme vom Fußboden aufsteigen und ohne Bruch in den Blütenhimmel übergehen.</p>
-        <p>Oben liegt Wand B mit F-O-104, Ta-104-1 und F-O-103, rechts Wand C mit dem Durchbruch zu R107, unten Wand D mit T-104-1. Links stehen die beiden Bogenlaibungen.</p>
-        <div class="tbl"><table>
-          <thead><tr><th>Fläche</th><th>Maß abgewickelt</th><th>Voute</th></tr></thead>
-          <tbody>
-            <tr><td>Wand B</td><td class="m">6.624 × 4.256</td><td class="m">669</td></tr>
-            <tr><td>Wand C</td><td class="m">6.250 × 4.229</td><td class="m">774</td></tr>
-            <tr><td>Wand D</td><td class="m">6.624 × 4.227</td><td class="m">617</td></tr>
-            <tr><td>Decke</td><td class="m">6.213 × 4.924</td><td class="m">–</td></tr>
-          </tbody>
-        </table></div>
-        <p class="fine">Maße in mm, zuzüglich 50 mm Beschnitt.</p>
-        <button class="cta ghost" type="button" data-go="2">Wände einzeln ansehen <span aria-hidden="true">→</span></button>
-      </aside>
-    </section>
-
-    <!-- Blatt 2 -->
-    <section class="sheet" role="tabpanel" id="blatt2" aria-labelledby="tab2" hidden>
-      <div class="viewer">
-        <div class="seg" role="group" aria-label="Fläche wählen" id="segWall"></div>
-        <button class="zoom" type="button" aria-label="Fläche vergrößern" id="wallZoom"><img id="img-wall" alt=""></button>
-        <div class="pair" id="wallPair" hidden>
-          <button class="zoom" type="button" aria-label="Bogenlaibung F-O-104 vergrößern"><img data-k="l104" alt="Bogenlaibung F-O-104" width="640" height="1420"></button>
-          <button class="zoom" type="button" aria-label="Bogenlaibung F-O-103 vergrößern"><img data-k="l103" alt="Bogenlaibung F-O-103" width="570" height="1409"></button>
-        </div>
-      </div>
-      <aside class="side">
-        <p class="kicker">Blatt 2 · <span id="wallKicker"></span></p>
-        <h3 class="side-h" id="wallTitle"></h3>
-        <p class="dim" id="wallDim"></p>
-        <p id="wallText"></p>
-        <p class="fine">Die Abwicklungen sind Ansichten von innen. Öffnungen sind mit 50 mm Beschnitt ausgespart, die Laibungen in die Nische eingeklappt.</p>
-      </aside>
-    </section>
-
-    <!-- Blatt 3 -->
-    <section class="sheet" role="tabpanel" id="blatt3" aria-labelledby="tab3" hidden>
-      <div class="viewer motif-v">
-        <button class="zoom" type="button" aria-label="Motiv vergrößern"><img id="img-motif" alt="" width="1100" height="1562"></button>
-        <div class="thumbs" role="group" aria-label="Motiv wählen" id="motifThumbs"></div>
-      </div>
-      <aside class="side">
-        <p class="kicker">Blatt 3 · Musterelemente nach Befund</p>
-        <h3 class="side-h" id="motifTitle"></h3>
-        <p class="dim" id="motifDim"></p>
-        <p id="motifText"></p>
-        <ol class="build">
-          <li><b>Außenwolke</b> 5–6 runde Lappen und 2 Kelchlappen</li>
-          <li><b>C-Bögen</b> heller Pinselbogen je Lappen, spitz auslaufend</li>
-          <li><b>Konturen</b> dunkel innen, sparsam eine zweite helle</li>
-          <li><b>Innenwolke</b> 3–4 Lappen mit Doppelkontur</li>
-          <li><b>Herz</b> Schnecke, Kelchbögen, roter Akzentfleck</li>
-        </ol>
-        <p class="fine">Stämme 5,5–12 cm, Äste 2–5 cm. Der Grund ist ein Adernnetz mit Zellen um 17 cm.</p>
-      </aside>
-    </section>
-
-    <!-- Blatt 4 -->
-    <section class="sheet" role="tabpanel" id="blatt4" aria-labelledby="tab4" hidden>
-      <div class="cmp" id="cmpGrid"></div>
-      <p class="fine cmp-note">CMYK: umgerechnet für Offsetdruck auf gestrichenem Papier (FOGRA39, ISO Coated v2). RAL: nächstliegender Farbton aus RAL Classic, ΔE gibt den Abstand an (unter 2 kaum sichtbar, über 5 deutlich). Alle Werte sind Näherungen und vor der Produktion am Farbfächer zu prüfen.</p>
-      <p class="fine cmp-note">Ausschnitt Wand B, Achse A bis Pfeiler neben Ta-104-1, ab +1,30 m bis Deckenkante, M 1:20. Alle Farbwelten nutzen dieselbe Vektorgeometrie. Im SVG ist jede Farbe eine eigene Klasse.</p>
-    </section>
-  </div>
-
-  <div class="lightbox" id="lb" hidden role="dialog" aria-modal="true" aria-label="Vergrößerte Ansicht">
-    <div class="lb-bar"><span id="lbCap"></span><span class="lb-actions"><span class="lb-nav" id="lbNav" hidden><button type="button" id="lbPrev" aria-label="Vorheriges Bild">←</button><button type="button" id="lbNext" aria-label="Nächstes Bild">→</button></span><button type="button" id="lbZoom">Originalgröße</button><button type="button" id="lbClose" aria-label="Schließen">✕</button></span></div>
-    <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
-  </div>
-</section>
-
-<!-- 7 -->
+<!-- 9 -->
 <section class="station" id="patina">
-  <div class="when"><b>Station 8</b><span class="date">Nächster Schritt</span></div>
+  <div class="when"><b>Station 9</b><span class="date">Nächster Schritt</span></div>
   <div class="body">
     <h2>Patina nach dem handgemalten Duktus</h2>
     <p>Zum Schluss erhält das Wandbild eine Patina, die dem handgemalten Duktus der Originalfassung nahekommt. Die Vektorzeichnung liefert die exakte Geometrie. Die Patina nimmt ihr die digitale Glätte und lässt die Flächen wieder wirken wie mit dem Pinsel auf Kalkputz gemalt.</p>
@@ -1169,6 +1487,29 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
   </div>
 </section>
 
+
+<!-- Neu: Einstiegs-Lightbox mit den neuesten Entwürfen -->
+<dialog class="nw" id="nw" aria-labelledby="nwTitle">
+  <div class="nw-in">
+    <header class="nw-head">
+      <p class="nw-kicker"><span class="nw-dot"></span>Neu · 06 Formsprache · Stand 02.12.2026</p>
+      <h2 id="nwTitle">Zwei Entwürfe zur <em>Formsprache</em></h2>
+      <p class="nw-lead">Diese Entwürfe dienen der Findung der Form- und Farbsprache. Die Formenbibliothek wird erweitert: Es entstehen weitere Blüten, darunter kleine Knospen, mittlere und große Blüten.</p>
+      <button class="nw-x" type="button" id="nwClose" aria-label="Schließen">✕</button>
+    </header>
+    <div class="nw-grid" id="nwGrid">
+      <figure class="nw-card" style="--i:0"><img src="img/ks/e1-a-k2.jpg" alt="Ausschnitt Entwurf 1 Blütenalphabet, Farbwelt A · Fotoanalyse" width="1152" height="1611" decoding="async"><figcaption><b>1</b><span>Blütenalphabet</span><em><i style="background:#843832"></i>A · Fotoanalyse</em></figcaption></figure>
+      <figure class="nw-card" style="--i:1"><img src="img/ks/e1-b-k2.jpg" alt="Ausschnitt Entwurf 1 Blütenalphabet, Farbwelt B · NCS" width="1152" height="1611" decoding="async"><figcaption><b>1</b><span>Blütenalphabet</span><em><i style="background:#2b5394"></i>B · NCS</em></figcaption></figure>
+      <figure class="nw-card" style="--i:2"><img src="img/ks/e2-a-k2.jpg" alt="Ausschnitt Entwurf 2 Handgemalt, Farbwelt A · Fotoanalyse" width="1152" height="1611" decoding="async"><figcaption><b>2</b><span>Handgemalt</span><em><i style="background:#783a34"></i>A · Fotoanalyse</em></figcaption></figure>
+      <figure class="nw-card" style="--i:3"><img src="img/ks/e2-b-k2.jpg" alt="Ausschnitt Entwurf 2 Handgemalt, Farbwelt B · NCS" width="1152" height="1611" decoding="async"><figcaption><b>2</b><span>Handgemalt</span><em><i style="background:#2b5394"></i>B · NCS</em></figcaption></figure>
+    </div>
+    <footer class="nw-foot">
+      <a class="cta" href="#kachelstreifen" id="nwGo">Zu 06 Formsprache <span aria-hidden="true">→</span></a>
+      <button class="nw-later" type="button" id="nwLater">Später ansehen</button>
+    </footer>
+  </div>
+</dialog>
+<button class="nw-pill" type="button" id="nwPill" hidden><span class="nw-dot"></span>Neue Entwürfe</button>
 
 <footer>
   <div class="f-credits">
@@ -1772,6 +2113,38 @@ window.__mixTrack&&window.__mixTrack();
 // Station 6: Vergleichsregler Original / Rekonstruktion
 ['faCmp','vaCmp','vbCmp'].forEach(id=>{const box=document.getElementById(id); if(!box) return; const r=box.querySelector('input');
   const set=()=>box.style.setProperty('--p',r.value+'%'); r.addEventListener('input',set); set();});
+// Station 5: Kachelstreifen, Hilfslinien ein/aus
+{ const b=document.getElementById('ksHlBtn'), mx=document.getElementById('ksMx'), key=document.getElementById('ksKey');
+  if(b&&mx) b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true'; b.setAttribute('aria-pressed',on); mx.closest('.ks-wide').classList.toggle('nohl',!on); key.querySelectorAll('li').forEach((li,i)=>{ if(i<4) li.style.visibility=on?'':'hidden';});}); }
+// Station 5: Einzelstreifen, Entwurf und Farbwelt
+{ const st={e:'e1',f:'a'}, EN={e1:'Entwurf 1 · Blütenalphabet',e2:'Entwurf 2 · Handgemalt'}, FN={a:'Farbwelt A · Fotoanalyse',b:'Farbwelt B · NCS'};
+  const one=document.getElementById('ksOne'), im=document.getElementById('ksOneImg'), cap=document.getElementById('ksOneCap');
+  const render=()=>{ im.src='img/ks/'+st.e+'-'+st.f+'.jpg'; im.alt='Kachelstreifen '+EN[st.e]+', '+FN[st.f]+': oben Wand B auf dem Kopf, Mitte Decke, unten Wand D, Öffnungen weiß ausgespart';
+    one.dataset.cap='Kachelstreifen · '+EN[st.e]+' · '+FN[st.f]; cap.textContent=EN[st.e]+' · '+FN[st.f]+' · Wand B auf dem Kopf, Decke, Wand D · 6.724 × 13.507 mm';
+    document.querySelectorAll('[data-ke]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ke===st.e)); document.querySelectorAll('[data-kf]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kf===st.f)); };
+  document.querySelectorAll('[data-ke]').forEach(b=>b.addEventListener('click',()=>{st.e=b.dataset.ke;render();}));
+  document.querySelectorAll('[data-kf]').forEach(b=>b.addEventListener('click',()=>{st.f=b.dataset.kf;render();})); }
+// Einstiegs-Lightbox „Neu“: öffnet beim Aufruf, einmal pro Sitzung; Pille öffnet sie wieder
+{ const dlg=document.getElementById('nw'), pill=document.getElementById('nwPill');
+  if(dlg&&typeof dlg.showModal==='function'){
+    const KEY='gutshaus-nw-2026-12-02', reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let seen=false; try{seen=sessionStorage.getItem(KEY)==='1';}catch(e){}
+    const open=()=>{ pill.hidden=true; dlg.classList.remove('closing'); dlg.showModal(); };
+    const close=(then)=>{ try{sessionStorage.setItem(KEY,'1');}catch(e){}
+      const done=()=>{ dlg.close(); dlg.classList.remove('closing'); pill.hidden=false; if(then) then(); };
+      if(reduce){done();return;} dlg.classList.add('closing'); setTimeout(done,260); };
+    document.getElementById('nwClose').addEventListener('click',()=>close());
+    document.getElementById('nwLater').addEventListener('click',()=>close());
+    dlg.addEventListener('cancel',e=>{e.preventDefault();close();});
+    dlg.addEventListener('click',e=>{ if(e.target===dlg) close(); });
+    document.getElementById('nwGo').addEventListener('click',e=>{ e.preventDefault();
+      close(()=>{ const t=document.getElementById('kachelstreifen'); if(!t) return;
+        t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); [900,1800,2800].forEach(ms=>setTimeout(()=>{ const top=t.getBoundingClientRect().top; if(Math.abs(top-60)>24) t.scrollIntoView({behavior:'auto',block:'start'}); },ms));
+        try{history.replaceState(null,'','#kachelstreifen');}catch(err){}
+        const r=t.querySelector('.ks-row'); if(r){ r.classList.remove('flash'); void r.offsetWidth; r.classList.add('flash'); } }); });
+    pill.addEventListener('click',open);
+    if(!seen && location.hash!=='#kachelstreifen') requestAnimationFrame(()=>setTimeout(open,350)); else pill.hidden=false;
+  } }
 </script>
 
 
