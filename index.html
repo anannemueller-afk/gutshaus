@@ -939,6 +939,92 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
 .ks-lead{font-weight:500!important}
 
 .nw-lead{font-weight:500}
+
+/* ===== Mobile-Optimierung (Vorschlag) ===== */
+@media (max-width:640px){
+  body{font-size:16px;padding-inline:16px}
+  .station{padding-block:44px}
+  .when::before{font-size:clamp(3.2rem,16vw,4.4rem)}
+  .body h2{font-size:clamp(1.9rem,8.4vw,2.4rem);margin-bottom:16px}
+  .hero{padding-block:28px 32px}
+  .hero h1{font-size:clamp(2.6rem,12vw,3.4rem)}
+  /* Navigation: eine wischbare Zeile statt drei Zeilen */
+  nav.toc{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;gap:0 20px;padding:12px 16px;margin-inline:-16px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  nav.toc::-webkit-scrollbar{display:none}
+  nav.toc a{flex:none;white-space:nowrap;scroll-snap-align:start}
+  /* Station 5: Repro-Ausschnitte als Wischreihe */
+  .grid.g3.repro{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}
+  .grid.g3.repro::-webkit-scrollbar{display:none}
+  .grid.g3.repro figure{flex:0 0 58%;scroll-snap-align:start}
+  /* Variante A/B: Ausschnitt und Wandbild nebeneinander statt untereinander */
+  .varA-pair{grid-template-columns:minmax(0,42.3fr) minmax(0,67.5fr)!important;gap:10px;margin-bottom:64px}
+  .varA-pair figcaption{font-size:11px}
+  .va-cmp-wrap > div:first-child{width:min(100%,300px)}
+  /* 06 Formsprache */
+  .ks5b{margin:64px 0 48px;padding-top:36px}
+  .ks5b .ks-intro2{grid-template-columns:minmax(0,1fr);gap:28px;margin-bottom:56px}
+  .ks5b .ks-wide{margin-top:20px}
+  .ks5b .ks-txt p{font-size:15px!important}
+  .ks-lead{font-size:1.12rem!important;margin-bottom:28px!important}
+  .ks-cmpt{font-size:13px}
+  .ks-cmpt thead th{font-size:1.05rem;padding-right:8px}
+  .ks-cmpt tbody th{width:4.2rem;padding-right:8px}
+  .ks-cmpt td{padding-right:8px}
+  .ks5b .ks-row + .ks-row{margin-top:56px}
+  .ks-row{gap:8px}
+  .ks-row .ks-fh{font-size:10px;letter-spacing:.02em}
+  .ks-row .ks-eh{font-size:1.3rem}
+  .ks-mx{margin-bottom:56px}
+  .ks-below .ks-sw-ctrl .seg button{padding:9px 12px;font-size:14px}
+  .ks-side .ks-key{gap:6px 16px;font-size:10.5px}
+  /* Lightbox und Pille */
+  .nw{width:calc(100vw - 16px)}
+  .nw-in{padding:18px}
+  .nw-head h2{font-size:2rem}
+  .nw-lead{font-size:14px}
+  .nw-pill{padding:10px 14px;font-size:12px;right:10px;bottom:10px}
+  /* Tabellen: weich wischen */
+  .tbl{margin-inline:-16px;padding-inline:16px}
+}
+
+/* Lightbox: mehr Abstand zum Bildschirmrand */
+.nw{width:min(1200px,calc(100vw - 2*clamp(20px,5vw,72px)))}
+.nw-in{max-height:calc(100dvh - 2*clamp(20px,5vh,64px))}
+@media (max-width:640px){.nw{width:calc(100vw - 48px)}.nw-in{padding:22px;max-height:calc(100dvh - 64px)}.nw-grid{margin-inline:0!important;padding-inline:0!important}}
+
+.nw-in:focus,.nw-in:focus-visible,.nw-grid:focus,.nw-grid:focus-visible{outline:none}
+
+/* Lightbox kompakter: passt auf einen Bildschirm */
+.nw-in{gap:clamp(12px,2vh,22px);padding:clamp(18px,3vh,32px) clamp(20px,3vw,36px)}
+.nw-head{padding-bottom:clamp(10px,1.6vh,16px)}
+.nw-head h2{font-size:clamp(1.7rem,min(3.6vw,5.4vh),3rem)}
+.nw-lead{font-size:14px}
+@media (min-width:761px){.nw-card img{max-height:min(42vh,400px)}}
+.nw-card figcaption{margin-top:6px}
+.nw-foot .cta{min-height:40px;padding:10px 16px}
+@media (max-width:640px){
+  .nw-kicker{font-size:10px;letter-spacing:.06em}
+  .nw-head{gap:6px;padding-right:40px}
+  .nw-head h2{font-size:1.6rem;line-height:1}
+  .nw-lead{font-size:13px;line-height:1.4}
+  .nw-x{width:36px;height:36px;top:-4px;right:-4px}
+  .nw-in{padding:18px;gap:12px}
+  .nw-card{flex:0 0 58%}
+  .nw-card img{max-height:min(34vh,300px);width:auto;max-width:100%}
+  .nw-card figcaption span{font-size:1rem}
+  .nw-foot{gap:8px 18px}
+}
+
+@media (min-width:761px){.nw-card img{width:100%;max-width:none;height:min(42vh,400px);max-height:none;object-fit:cover;aspect-ratio:auto}}
+@media (max-width:640px){.nw-card img{max-height:min(30vh,280px)}}
+.nw-x:focus:not(:focus-visible){outline:none}
+.nw[open] .nw-x{outline:none}
+.nw-x:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+
+@media (max-width:640px) and (max-height:640px){.nw-card img{max-height:24vh}.nw-head h2{font-size:1.4rem}.nw-in{padding:14px;gap:10px}}
+
+@media (max-width:640px){.nw-card{flex:0 0 46%}.nw-card img{width:100%;max-width:none;height:min(30vh,280px);max-height:none;object-fit:cover}}
+@media (max-width:640px) and (max-height:640px){.nw-card img{height:24vh}}
 </style>
 
 <div class="wrap">
@@ -2152,6 +2238,10 @@ window.__mixTrack&&window.__mixTrack();
     pill.addEventListener('click',open);
     if(!seen && location.hash!=='#kachelstreifen') requestAnimationFrame(()=>setTimeout(open,350)); else pill.hidden=false;
   } }
+// Mobile: aktiven Menüpunkt in der wischbaren Navigation sichtbar halten
+{ const nav=document.querySelector('nav.toc');
+  if(nav){ const mo=new MutationObserver(()=>{ const a=nav.querySelector('a.on'); if(a && nav.scrollWidth>nav.clientWidth){ nav.scrollTo({left:a.offsetLeft-16,behavior:'smooth'}); } });
+    nav.querySelectorAll('a').forEach(a=>mo.observe(a,{attributes:true,attributeFilter:['class']})); } }
 </script>
 
 
