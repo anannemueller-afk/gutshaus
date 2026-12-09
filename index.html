@@ -1364,8 +1364,8 @@ tr.fa-target td{font-weight:500;border-top:1px solid var(--rule)}
 
       <div class="ks-below">
       <figure class="ks-one">
-        <button class="zoom-x ks-st" type="button" id="ksOne" data-cap="Kachelstreifen · Bisheriger Flächenentwurf, Handgemalt · Farbwelt A" aria-label="Kachelstreifen vergrößern"><img id="ksOneImg" src="img/ks/e2-a.jpg?v=3" alt="Kachelstreifen bisheriger Flächenentwurf Handgemalt, Farbwelt A: oben Wand B auf dem Kopf, Mitte Decke, unten Wand D, Öffnungen ausgespart" width="1300" height="2611"><img class="ks-hl" src="img/ks/hilfslinien.png" alt="" width="1300" height="2611"><svg class="ks-svg" viewBox="0 0 2647 5318" preserveAspectRatio="none" aria-hidden="true"><g class="sel"><rect x="858.5" y="1043.3" width="165.6" height="231.6"/><circle cx="1090" cy="1159" r="70"/><text x="1090" y="1159">1</text></g></svg></button>
-        <figcaption id="ksOneCap">Bisheriger Flächenentwurf · Handgemalt · Farbwelt A · Wand B auf dem Kopf, Decke, Wand D · 6.724 × 13.507 mm</figcaption>
+        <button class="zoom-x ks-st" type="button" id="ksOne" data-cap="Kachelstreifen · Flächenentwurf Rot und Royalblau" aria-label="Kachelstreifen vergrößern"><img id="ksOneImg" src="img/ks/royalblau.jpg" alt="Kachelstreifen Flächenentwurf Rot und Royalblau: oben Wand B auf dem Kopf, Mitte Decke, unten Wand D, Öffnungen ausgespart" width="1300" height="2611"><img class="ks-hl" src="img/ks/hilfslinien.png" alt="" width="1300" height="2611"><svg class="ks-svg" viewBox="0 0 2647 5318" preserveAspectRatio="none" aria-hidden="true"><g class="sel"><rect x="858.5" y="1043.3" width="165.6" height="231.6"/><circle cx="1090" cy="1159" r="70"/><text x="1090" y="1159">1</text></g></svg></button>
+        <figcaption id="ksOneCap">Flächenentwurf Rot und Royalblau · Wand B auf dem Kopf, Decke, Wand D · 6.724 × 13.507 mm</figcaption>
       </figure>
       <div class="ks-side">
       <div class="ks-ctrl">
@@ -2292,14 +2292,6 @@ window.__mixTrack&&window.__mixTrack();
 // Station 5: Kachelstreifen, Hilfslinien ein/aus
 { const b=document.getElementById('ksHlBtn'), mx=document.querySelector('.ks-below'), key=document.getElementById('ksKey');
   if(b&&mx) b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true'; b.setAttribute('aria-pressed',on); mx.closest('.ks-wide').classList.toggle('nohl',!on); key.querySelectorAll('li').forEach((li,i)=>{ if(i<4) li.style.visibility=on?'':'hidden';});}); }
-// Station 5: Einzelstreifen, Entwurf und Farbwelt
-{ const st={e:'e2',f:'a'}, EN={e1:'Entwurf 1 · Blütenalphabet',e2:'Entwurf 2 · Handgemalt'}, FN={a:'Farbwelt A · Fotoanalyse',b:'Farbwelt B · NCS'};
-  const one=document.getElementById('ksOne'), im=document.getElementById('ksOneImg'), cap=document.getElementById('ksOneCap');
-  const render=()=>{ im.src='img/ks/'+st.e+'-'+st.f+'.jpg'+(st.e==='e2'?'?v=3':''); im.alt='Kachelstreifen '+EN[st.e]+', '+FN[st.f]+': oben Wand B auf dem Kopf, Mitte Decke, unten Wand D, Öffnungen weiß ausgespart';
-    one.dataset.cap='Kachelstreifen · '+EN[st.e]+' · '+FN[st.f]; cap.textContent=EN[st.e]+' · '+FN[st.f]+' · Wand B auf dem Kopf, Decke, Wand D · 6.724 × 13.507 mm';
-    document.querySelectorAll('[data-ke]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ke===st.e)); document.querySelectorAll('[data-kf]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kf===st.f)); };
-  document.querySelectorAll('[data-ke]').forEach(b=>b.addEventListener('click',()=>{st.e=b.dataset.ke;render();}));
-  document.querySelectorAll('[data-kf]').forEach(b=>b.addEventListener('click',()=>{st.f=b.dataset.kf;render();})); }
 // Einstiegs-Lightbox „Neu“: öffnet beim Aufruf, einmal pro Sitzung; Pille öffnet sie wieder
 { const dlg=document.getElementById('nw'), pill=document.getElementById('nwPill');
   if(dlg&&typeof dlg.showModal==='function'){
